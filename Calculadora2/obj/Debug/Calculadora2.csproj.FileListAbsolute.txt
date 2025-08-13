@@ -1,0 +1,10 @@
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\obj\Debug\Calculadora2.csproj.AssemblyReference.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\obj\Debug\Calculadora2.formCalculadora.resources
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\obj\Debug\Calculadora2.Properties.Resources.resources
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\obj\Debug\Calculadora2.csproj.GenerateResource.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\obj\Debug\Calculadora2.csproj.CoreCompileInputs.cache
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\bin\Debug\Calculadora2.exe.config
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\bin\Debug\Calculadora2.exe
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\bin\Debug\Calculadora2.pdb
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\obj\Debug\Calculadora2.exe
+C:\Users\gabsy\OneDrive\Área de Trabalho\Calculadora2\Calculadora2\obj\Debug\Calculadora2.pdb
